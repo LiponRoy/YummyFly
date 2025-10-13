@@ -2,9 +2,9 @@ import useSWR from 'swr';
 import { fetcher } from '@/lib/fetcher';
 
 // getting all Restaurant
-export function useRestaurant() {
+export function useRestaurant() { 
   const { data, error, isLoading } = useSWR(
-    `${process.env.NEXT_PUBLIC_API_BASE_URL}/all`,
+    `${process.env.NEXT_PUBLIC_API_BASE_URL}/restaurant/all`,
     fetcher
   );
 

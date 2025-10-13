@@ -81,7 +81,7 @@ if (!restaurant) {
         <div className="container-custom mt-4 relative mx-4 md:mx-1 ">
           <div className="w-full flex flex-col justify-start items-start ">
             {/* // top restaurant info */}
-            <div className="w-full md:w-[55%] grid grid-cols-1 md:grid-cols-8 md:space-x-2 ">
+            <div className="w-full md:w-[55%] grid grid-cols-1 md:grid-cols-8 md:space-x-2 mt-3">
               <div className="md:col-span-2 ">
                 <Image
                   src={restaurant.imageUrl}
